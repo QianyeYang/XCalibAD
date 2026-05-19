@@ -1,0 +1,12 @@
+icecream
+imageio
+loguru
+numpy
+opencv-python
+pandas
+pillow
+pyyaml
+tensorboard
+torch
+torchvision
+tqdm

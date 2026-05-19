@@ -1,0 +1,62 @@
+experiment_group: !!str "pairwiseDoppler"
+
+arch: !!seq
+  - !!str "transB2DBiLevelWithBloodFlow"
+  - !!str "transB2DBiLevelWithBloodFlow"
+
+# Training parameters
+lr: !!float 1e-4
+lower_lr: !!float 1e-4
+upper_lr: !!float 1e-4
+batch_size: !!int 4
+upper_batch_size: !!int 4
+inference_batch_size: !!int 4
+num_epochs: !!int 1500
+num_cpus: !!int 16
+gpu_ids: !!seq
+  - !!int 0
+save_frequency: !!int 20
+val_warmup: !!int 0
+overwrite: !!bool False
+
+# Checkpoint management
+continue_train: !!bool False
+break_point: latest
+
+# Data paths
+data_root: !!str "../dopplerFanExtractor/temp/BModeDoppler-v1"
+video_root: !!str "../dopplerFanExtractor/temp/BModeDoppler-v1-jpg-fps16"
+mask_root: !!str "../dopplerFanExtractor/temp/BModeDoppler-v1-diffmask-fps16-e2d1"
+exclude_list_train: !!str "src/preprocessing/pairwiseDoppler/bad_quality_cases_train.json"
+exclude_list_val: !!str "src/preprocessing/pairwiseDoppler/bad_quality_cases_val.json"
+leaveout_site: !!str "05"
+
+# Data parameters
+input_shape: !!seq
+  - !!int 256
+  - !!int 256
+sample_time: !!float 1.5
+fps: !!int 16
+
+# UNet architecture parameters (lower model)
+init_channels: !!int 16
+unet_depth: !!int 4
+
+# Bi-level split
+upper_split_ratio: !!float 0.5
+split_seed: !!int 42
+
+# Rendering + loss hyperparameters (lower model)
+gamma: !!float 1.0
+k: !!float 8.0
+lambda_dice: !!float 1.0
+lambda_smooth: !!float 0.2
+lambda_in: !!float 5.0
+lambda_out: !!float 1.0
+out_mix_alpha: !!float 0.5
+eps: !!float 1e-6
+
+# Upper model + weighting hyperparameters
+sigma_min: !!float 1e-3
+tau: !!float 1.0
+alpha: !!float 1.0
