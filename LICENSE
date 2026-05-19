@@ -1,0 +1,51 @@
+XCalibAD Research Non-Commercial License
+
+Copyright (c) 2026 Qianye Yang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to use, copy,
+modify, merge, publish, and distribute copies of the Software solely for
+non-commercial research purposes, subject to the conditions below.
+
+1. Research-only use.
+   The Software may be used only for non-commercial research, academic study,
+   teaching, reproducibility, benchmarking, and related scholarly activities.
+
+2. No commercial use.
+   Commercial use is not permitted without prior written permission from the
+   copyright holder. Commercial use includes, without limitation, use of the
+   Software or derivative works in a product, service, internal business
+   workflow, consulting engagement, paid clinical workflow, revenue-generating
+   activity, or any activity intended for commercial advantage or monetary
+   compensation.
+
+3. No clinical or production use.
+   The Software is provided for research only. It is not approved, validated, or
+   licensed for clinical diagnosis, treatment decisions, patient management,
+   medical device use, or production deployment.
+
+4. Redistribution.
+   Any copy or substantial portion of the Software, including modified versions,
+   must retain this license notice and the copyright notice above. Redistributed
+   versions must preserve the same non-commercial research-only restrictions.
+
+5. No sublicense for commercial rights.
+   Nothing in this license grants permission to sublicense, sell, lease, host,
+   offer as a service, or otherwise commercialize the Software or derivative
+   works.
+
+6. Third-party materials.
+   This license applies only to the Software in this repository. Third-party
+   dependencies, datasets, pretrained weights, and external assets are governed
+   by their own license terms.
+
+7. Warranty disclaimer.
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, NONINFRINGEMENT, ACCURACY, SAFETY, OR
+   REGULATORY COMPLIANCE. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+   LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+   CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+For commercial licensing or other permissions, contact the copyright holder.
