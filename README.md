@@ -53,11 +53,54 @@ The public scaffold includes empty bad-case exclude-list placeholders at:
 
 Replace these with your local quality-control lists if needed.
 
-## Tests
+## Data Folder Structure
 
-```bash
-pytest
+The YAML configs use three dataset roots:
+
+- `data_root`: pickle metadata files, one `.pkl` per sequence
+- `video_root`: extracted RGB video frames as `.jpg`
+- `mask_root`: precomputed Doppler color-region masks as `.png`
+
+Each pickle file should contain a `video_path` value. That value is used as the
+relative folder name under both `video_root` and `mask_root`.
+
+Example:
+
+```text
+data/
+└── pairwiseDoppler/
+    ├── metadata/                         # data_root
+    │   ├── 01-10001+01-100010.pkl
+    │   ├── 01-10002+01-100020.pkl
+    │   └── 02-20001+02-200010.pkl
+    ├── frames-fps16/                     # video_root
+    │   ├── 01-10001+01-100010/
+    │   │   ├── 000000.jpg
+    │   │   ├── 000001.jpg
+    │   │   └── ...
+    │   ├── 01-10002+01-100020/
+    │   │   ├── 000000.jpg
+    │   │   └── ...
+    │   └── 02-20001+02-200010/
+    │       ├── 000000.jpg
+    │       └── ...
+    └── diffmask-fps16/                   # mask_root
+        ├── 01-10001+01-100010/
+        │   ├── 000000.png
+        │   ├── 000001.png
+        │   └── ...
+        ├── 01-10002+01-100020/
+        │   ├── 000000.png
+        │   └── ...
+        └── 02-20001+02-200010/
+            ├── 000000.png
+            └── ...
 ```
 
-The included tests generate tiny synthetic inputs and verify that both released
-architectures can be constructed and produce finite losses.
+For this example, set the config paths as:
+
+```yaml
+data_root: data/pairwiseDoppler/metadata
+video_root: data/pairwiseDoppler/frames-fps16
+mask_root: data/pairwiseDoppler/diffmask-fps16
+```
